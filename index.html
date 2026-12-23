@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AETHINA — choose a demo</title>
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; min-height: 100vh; display: grid; place-items: center;
+    background: radial-gradient(1200px 600px at 20% -10%, #1d3350, #0b1420 60%);
+    color: #eef3f8; font-family: "DM Sans", "Inter", -apple-system, "Segoe UI", sans-serif;
+    padding: 32px 20px;
+  }
+  main { width: min(1040px, 100%); }
+  h1 { margin: 0 0 4px; font-size: clamp(1.7rem, 4vw, 2.4rem); letter-spacing: -.02em; }
+  p.lead { margin: 0 0 28px; color: #9fb2c6; }
+  .grid { display: grid; gap: 18px; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); }
+  a.card {
+    display: block; padding: 22px; border-radius: 18px; text-decoration: none; color: inherit;
+    border: 1px solid rgba(255,255,255,.12); background: rgba(255,255,255,.04);
+    transition: transform .18s ease, border-color .18s ease, background .18s ease;
+  }
+  a.card:hover, a.card:focus-visible { transform: translateY(-3px); border-color: rgba(255,255,255,.32); background: rgba(255,255,255,.08); }
+  .swatch { height: 104px; border-radius: 12px; margin-bottom: 16px; display: flex; align-items: flex-end; padding: 12px; font-weight: 700; letter-spacing: .08em; font-size: .8rem; }
+  .v1 .swatch { background: linear-gradient(135deg, #1c1712, #3b2c1c 55%, #e0932f); color: #ffe9c4; }
+  .v2 .swatch { background: linear-gradient(135deg, #0d2035, #124a52 55%, #2dd9b6); color: #dffaf4; }
+  .v3 .swatch { background: linear-gradient(135deg, #0c1c33, #0f4a6e 55%, #2fd1c5); color: #e0fbf7; }
+  .tag { display: inline-block; font-size: .72rem; letter-spacing: .1em; text-transform: uppercase; color: #9fb2c6; margin-bottom: 8px; }
+  h2 { margin: 0 0 6px; font-size: 1.15rem; }
+  p { margin: 0; color: #a9bccf; line-height: 1.5; font-size: .93rem; }
+  .go { margin-top: 14px; font-weight: 600; color: #fff; }
+  footer { margin-top: 26px; color: #7d93a8; font-size: .85rem; }
+</style>
+</head>
+<body>
+<main>
+  <h1>AETHINA</h1>
+  <p class="lead">Three single-file builds of the rainwater pipe monitoring demo. Tap one — it runs offline in the browser, no server needed.</p>
+  <div class="grid">
+    <a class="card v1" href="AETHINA-v1.html">
+      <div class="swatch">VERSION 1</div>
+      <span class="tag">Sidebar · warm gold</span>
+      <h2>Monitoring workspace</h2>
+      <p>8 seeded inspections, overview, records, alerts, analytics, admin portal and printable reports.</p>
+      <div class="go">Open version 1 →</div>
+    </a>
+    <a class="card v2" href="AETHINA-v2.html">
+      <div class="swatch">VERSION 2</div>
+      <span class="tag">Top nav · navy &amp; teal</span>
+      <h2>Monitoring dashboard</h2>
+      <p>32 seeded inspections, filterable records, detail reports, review workflow and an inspection editor.</p>
+      <div class="go">Open version 2 →</div>
+    </a>
+    <a class="card v3" href="AETHINA-v3.html">
+      <div class="swatch">VERSION 3</div>
+      <span class="tag">Top nav · deep navy</span>
+      <h2>Monitoring dashboard · 128 records</h2>
+      <p>128 seeded inspections, annotated photo overlay, alerts, analytics and a full admin portal.</p>
+      <div class="go">Open version 3 →</div>
+    </a>
+  </div>
+  <footer>All three work by first tap; records and photos you add stay in this browser.</footer>
+</main>
+</body>
+</html>
